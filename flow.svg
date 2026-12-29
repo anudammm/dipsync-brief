@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc">
+  <title id="title">Как из CSV получается утренняя сводка</title>
+  <desc id="desc">Python проверяет данные и считает показатели. DeepSeek предлагает действия для товаров с отклонениями. Сводка собирается в памяти и выводится в консоль или в Telegram.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#46617e"/></marker>
+    <marker id="green" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#08786f"/></marker>
+  </defs>
+  <rect width="960" height="280" rx="18" fill="#f3f6fa"/>
+  <g fill="#fff" stroke="#cfdae6">
+    <rect x="22" y="24" width="164" height="104" rx="12"/>
+    <rect x="222" y="24" width="218" height="104" rx="12"/>
+    <rect x="518" y="24" width="196" height="104" rx="12"/>
+  </g>
+  <rect x="750" y="24" width="188" height="104" rx="12" fill="#173454"/>
+  <rect x="361" y="176" width="238" height="82" rx="12" fill="#d9f3ed" stroke="#88cfc0"/>
+  <g fill="none" stroke-width="2">
+    <path d="M186 76H218" marker-end="url(#arrow)" stroke="#46617e"/>
+    <path d="M440 76H514" marker-end="url(#arrow)" stroke="#46617e"/>
+    <path d="M714 76H746" marker-end="url(#arrow)" stroke="#46617e"/>
+    <path d="M288 128V207Q288 217 298 217H357" marker-end="url(#green)" stroke="#08786f"/>
+    <path d="M599 217H654Q664 217 664 207V132" marker-end="url(#green)" stroke="#08786f"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#173454">
+    <g font-size="19" font-weight="bold">
+      <text x="104" y="56">CSV магазина</text>
+      <text x="331" y="56">Расчёты в Python</text>
+      <text x="616" y="56">Сводка</text>
+      <text x="844" y="56" fill="#fff">Консоль</text>
+      <text x="480" y="210" fill="#075950">DeepSeek</text>
+    </g>
+    <g font-size="16" fill="#405872">
+      <text x="104" y="84">Продажи, запасы</text><text x="104" y="105">и реклама</text>
+      <text x="331" y="84">Проверка данных,</text><text x="331" y="105">сравнение и приоритет</text>
+      <text x="479" y="64" font-size="14">цифры</text>
+      <text x="616" y="84">Сборка в памяти</text><text x="616" y="105">при запуске</text>
+      <text x="844" y="84" fill="#d8eaff">и Telegram</text><text x="844" y="105" fill="#d8eaff">по флагу --telegram</text>
+      <text x="480" y="235" fill="#075950">через OpenRouter</text>
+      <text x="269" y="186" text-anchor="end" fill="#075950">Отклонения</text>
+      <text x="269" y="207" text-anchor="end" fill="#075950">без названий и SKU</text>
+      <text x="683" y="186" text-anchor="start" fill="#075950">Что проверить</text>
+      <text x="683" y="207" text-anchor="start" fill="#075950">по каждому товару</text>
+    </g>
+  </g>
+</svg>
